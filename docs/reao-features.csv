@@ -1,0 +1,74 @@
+ID,Category,Feature,Observation,Evidence,Build references,Source
+F01,Site and account,Home and status,"Live status, server clock, maintenance messages and public version display.",Page,,https://re-ao.fyi/
+F02,Site and account,Browser play,Play in a browser with character selection after sign-in.,Page,,https://re-ao.fyi/play
+F03,Site and account,Desktop launcher,"Windows, macOS and Linux download choices with updates and file verification. The page describes the same game on each platform.",Page,,https://re-ao.fyi/download
+F04,Site and account,Multi-window play,"The download guide documents a shared three-session limit per connection, including browser sessions.",Page,,https://re-ao.fyi/download
+F05,Site and account,Account lifecycle,"Registration, sign-in, verification, password recovery and acceptance of updated terms have dedicated flows.",UI,,https://re-ao.fyi/site/strings.js
+F06,Site and account,Account dashboard,"The dashboard describes shared Angel Gold, character location, level, last play and a stuck-character reset.",UI,,https://re-ao.fyi/site/strings.js
+F07,Site and account,Separate test world,"Eligible testers are shown a separate play option. Account text says characters, bank and balances stay separate.",UI,,https://re-ao.fyi/site/strings.js
+F08,Site and account,Character management,"Create, select, rename and delete characters. Availability can depend on account state.",UI,,https://re-ao.fyi/js/ui/start.js
+F09,Site and account,Server community,"News, Discord announcements, rules and privacy information link the site to the community.",Page,,https://re-ao.fyi/news
+F10,Discovery and controls,Shared wiki,The website and in-game reference use the same viewer. Players can open a specific entry by link.,UI,,https://re-ao.fyi/wiki
+F11,Discovery and controls,Global search,"Cross-section search, keyboard navigation, sorting, favorites and recently viewed entries support repeat visits.",UI,,https://re-ao.fyi/js/ui/wiki_r41bq.js?v=3
+F12,Discovery and controls,Item discovery,"Item sources include crafting, gathering, rewards, chests, drops, exchanges, shops and Rifts. Item previews show tier and related sets.",UI,,https://re-ao.fyi/js/ui/wiki_r41bq.js?v=3
+F13,Discovery and controls,Map discovery,"Map pages connect monsters, NPCs, resources and exits. A minimap and markers provide spatial context.",UI,,https://re-ao.fyi/js/ui/wiki_r41bq.js?v=3
+F14,Discovery and controls,Visual preferences,Eight HUD color themes are advertised. The Rift tracker can be moved and reset.,Page,,https://re-ao.fyi/
+F15,Discovery and controls,Input and shortcuts,"Rebindable controls, drag and drop, item tooltips, emote slots and quick actions are represented in the web client.",UI,,https://re-ao.fyi/js/main.js
+F16,Discovery and controls,Chat presentation,"Channel colors distinguish public, trade, league, team and other conversations.",Notes,"r41is213, r41is229",https://re-ao.fyi/api/sitio/news.json
+F17,World and progression,Navigation,World map and minimap coexist with an Angels GO destination list showing monster levels and a teleport control.,UI,,https://re-ao.fyi/js/ui/angelsgo.js
+F18,World and progression,Combat feedback,"Target health, casting, effects, recovery and death notices communicate combat state.",UI,,https://re-ao.fyi/js/main.js
+F19,World and progression,Jobs and equipment,A combat job and production job can belong to one character. A job switch changes gear context.,UI,,https://re-ao.fyi/js/ui/dual_job_r41bo.js
+F20,World and progression,Skill progression,"Job changes, spell ordering and skill filters appear in change history.",Notes,"r41is111, r41is148, r41is212, r41is218",https://re-ao.fyi/api/sitio/news.json
+F21,World and progression,Quest tracking,"Quest log, tracker, objectives, NPC dialogue and reward information connect to wiki entries.",UI,,https://re-ao.fyi/js/main.js
+F22,World and progression,Achievements and titles,The team describes account-wide achievements and titles. This differs from rewards tracked per character.,Notes,r41is112,https://re-ao.fyi/api/sitio/news.json
+F23,World and progression,Level rewards,The launch announcement describes level-up mail. Later notes discuss delivery during hunting and battlefield play.,Notes,r41is46,https://re-ao.fyi/api/sitio/news.json
+F24,World and progression,Treasure maps,Treasure chests have location restrictions. One patch limits selection to populated World maps.,Notes,r41is52,https://re-ao.fyi/api/sitio/news.json
+F25,World and progression,Travel after combat,The notes discuss enemies continuing to damage characters after travel and a fix for clearing that interaction.,Notes,r41is31,https://re-ao.fyi/api/sitio/news.json
+F26,Dungeons and bosses,Dimensional Rift,"The homepage identifies dungeons from Myth Angels Online. The portal groups stages, levels, boss encounters and key requirements.",Page,,https://re-ao.fyi/
+F27,Dungeons and bosses,Rift matchmaking,"The portal distinguishes a player's own room, open runs, party runs and cleared rooms. Quick match and new-room actions coexist.",UI,,https://re-ao.fyi/js/ui/mao_dungeons_r41di.js
+F28,Dungeons and bosses,Rift access,"Fragment and key counts, difficulty choices, closed stages and future expansion notices are represented. Live restrictions can vary.",UI,,https://re-ao.fyi/js/ui/mao_dungeons_r41di.js
+F29,Dungeons and bosses,Rift encounter cues,A floor circle signals where the party can advance an encounter. The run panel tracks elapsed time and defeated enemies.,UI,,https://re-ao.fyi/js/ui/rift_marks_r41is.js
+F30,Dungeons and bosses,Rift results,"The summary separates player kills, bosses, deaths, score and rank from EXP, gold, item rewards and a possible next stage.",UI,,https://re-ao.fyi/js/ui/mao_dungeons_r41di.js
+F31,Dungeons and bosses,Rift contribution,Party participation can include support actions. Patch history discusses stage rewards and eligibility for shared combat EXP separately.,Notes,"r41is31, r41is66",https://re-ao.fyi/api/sitio/news.json
+F32,Dungeons and bosses,Rift progression,"Tokens, material boxes, gem pouches, first-clear incentives and keyed finales link runs to long-term progression.",Notes,"r41is98, r41is198, r41is241-248",https://re-ao.fyi/api/sitio/news.json
+F33,Dungeons and bosses,Native instances,"Separate native dungeon notes describe boss completion, participant rewards and room cleanup after everyone leaves.",Notes,"r41is120, r41is121",https://re-ao.fyi/api/sitio/news.json
+F34,Dungeons and bosses,Field bosses,"Boss eggs, a spawning totem, a hatch countdown and an egg inventory change how players locate fights.",UI,,https://re-ao.fyi/js/ui/boss_eggs_r41er.js
+F35,Dungeons and bosses,Olympus Tower,The client has a dedicated tower countdown display. This alone cannot establish the playable floors.,UI,,https://re-ao.fyi/js/ui/boards_r40.js
+F36,Items and economy,Inventory and storage,"Backpack, special bags, warehouse deposits and withdrawals, equipment and disposal share an inventory interface.",UI,,https://re-ao.fyi/js/ui/windows.js
+F37,Items and economy,Stack handling,"The team documents stack splitting and quantity selection, then changes to send only modified inventory state.",Notes,"r41is95, r41is96, r41is263",https://re-ao.fyi/api/sitio/news.json
+F38,Items and economy,Gear enhancement,"Fusion, amplification, repair, gems, hammers, set bonuses and recipe tooltips are distinct parts of the item experience.",UI,,https://re-ao.fyi/js/main.js
+F39,Items and economy,Card Book,"Card sets, card lists, collection confirmation and star grades appear in the collection interface.",UI,,https://re-ao.fyi/js/ui/cards.js
+F40,Items and economy,Equipment album,An album window is present alongside achievements and card collection. The exact bonuses remain untested.,UI,,https://re-ao.fyi/js/main.js
+F41,Items and economy,Star Blessing,"Sign storage, a matrix, upgrades, divination, conversion, bingo and exchange share a progression window.",UI,,https://re-ao.fyi/js/ui/stars.js
+F42,Items and economy,Personal trade,Two participants confirm an exchange. A separate stall interface supports selling and advertising.,UI,,https://re-ao.fyi/js/ui/trade.js
+F43,Items and economy,Gold exchange,The purchase panel distinguishes carried gold from account Angel Gold and presents daily allowances when applicable.,UI,,https://re-ao.fyi/js/ui/ag_exchange_r41bb.js
+F44,Items and economy,Mall and gifting,Patch notes describe bulk purchase and gifting. The presence of a mall does not establish real-money sales.,Notes,r41is250,https://re-ao.fyi/api/sitio/news.json
+F45,Items and economy,Activity exchange,The activity board offers exchanges for enhancement materials and mount-related goods.,Notes,r41is151,https://re-ao.fyi/api/sitio/news.json
+F46,Production and companions,Gathering,Gathering supports a selected resource and a self-defense option that can return the character to work.,UI,,https://re-ao.fyi/js/ui/angelbaby.js
+F47,Production and companions,Manufacturing,"Recipe visibility, craftable filters, batch production and learned-state filters come up in development history.",Notes,"r41is61, r41is241-248",https://re-ao.fyi/api/sitio/news.json
+F48,Production and companions,Producer orders,Order vendors and delivery rewards provide a production progression path alongside crafting.,Notes,"r41is37, r41is68",https://re-ao.fyi/api/sitio/news.json
+F49,Production and companions,Cooking,"Chef recipes include recovery consumables, giving gathering and production a combat-facing use.",Notes,r41is67,https://re-ao.fyi/api/sitio/news.json
+F50,Production and companions,Pet care,"Summoning, pet information, revival and care are separate from the player's equipment.",UI,,https://re-ao.fyi/js/main.js
+F51,Production and companions,Pet evolution,The evolution preview shows branches and abilities. Players can choose the path ahead of time or clear a choice.,Notes,r41is255,https://re-ao.fyi/api/sitio/news.json
+F52,Production and companions,Pet housing,The Raise-a-Pet Room and house resource gathering appear in separate fixes.,Notes,"r41is90, r41is173",https://re-ao.fyi/api/sitio/news.json
+F53,Production and companions,Rides and robots,The wiki lists rides and robots with speed. The home page advertises custom recolors.,Page,,https://re-ao.fyi/wiki#rides
+F54,Production and companions,Angel Baby,"Eight control areas cover active assistance, team behavior, purchasing, resupply and a log. See the dedicated review.",UI,,https://re-ao.fyi/js/ui/angelbaby.js
+F55,Social and housing,Parties and inspection,"Group controls, invitations, equipment inspection, player menus and following are present in the client.",UI,,https://re-ao.fyi/js/main.js
+F56,Social and housing,Relationships,"Friends, blocked players, mail and unread indicators support contact outside a party.",UI,,https://re-ao.fyi/js/main.js
+F57,Social and housing,Marriage,"Proposal, relationship status, ring information and separation controls appear in the spouse window.",UI,,https://re-ao.fyi/js/ui/marriage.js
+F58,Social and housing,Leagues,"League creation, badges, membership, duties, notices, storage and territory controls support group organization.",UI,,https://re-ao.fyi/js/ui/league.js
+F59,Social and housing,League farming,"Watering, fertilizing and harvesting are coordinated through a farm work interface.",UI,,https://re-ao.fyi/js/ui/farm.js
+F60,Social and housing,Housing,"Furnishing, moving, rotating, recovering furniture, visitor controls and votes appear in the housing experience.",UI,,https://re-ao.fyi/js/ui/house.js
+F61,Social and housing,House discovery,"Players can look up houses, request entry and view ranking information.",UI,,https://re-ao.fyi/js/ui/housing_area_r41aj.js
+F62,Social and housing,Rankings,"Ranking panels present player, faction and house information. The exact ranking schedule remains unverified.",UI,,https://re-ao.fyi/js/ui/rankings_r40.js
+F63,Competition and events,Faction PvP,The home page advertises persistent faction conflict and a weekly Saturday Totem Battle. Map flags alone cannot tell when combat is allowed.,Page,,https://re-ao.fyi/
+F64,Competition and events,Totem War,"Territorial ownership, fortification, contributions and upgrades are visible. The world map has an ownership overlay.",Notes,r41is132,https://re-ao.fyi/api/sitio/news.json
+F65,Competition and events,Holy Battlefield,"Team crystals, gates, statues and personal scores have battlefield-specific displays.",UI,,https://re-ao.fyi/js/ui/battlefield.js
+F66,Competition and events,League War,"Registration, entry, reputation, standings and reward redemption have dedicated views.",UI,,https://re-ao.fyi/js/ui/war.js
+F67,Competition and events,Angel Arena,"A patch lists arena and battlefield restrictions on pets, including a time-dependent Totem War restriction.",Notes,r41is259,https://re-ao.fyi/api/sitio/news.json
+F68,Competition and events,Angel Elementary,"The quiz interface contains registration, special items, timed questions, scores and standings.",UI,,https://re-ao.fyi/js/ui/school.js
+F69,Competition and events,Daily activities,"The activity board shows sign-in and online rewards, reset countdowns, event times, locations and exchange options.",UI,,https://re-ao.fyi/js/ui/activities.js
+F70,Competition and events,Angel Pass and minigames,"The client names Angel Pass, Pachinko, roulette, Gomoku, Big Two, Bingo and Othello. Each title's availability remains untested.",UI,,https://re-ao.fyi/js/ui/minigames.js
+F71,Competition and events,Community milestones,"Grand Opening linked adventurer, producer and Rift tickets to personal goals and server-wide meters. This was a launch event.",Page,,https://re-ao.fyi/news#n-2026-11-14-81d689
+F72,Competition and events,Live announcements,"Seasonal announcements, scheduled notices and staff-run events are described separately from permanent game modes.",Notes,"r41is87, r41is88, r41is233",https://re-ao.fyi/api/sitio/news.json
+F73,Competition and events,Redemption and alerts,"The activity interface includes code redemption, entry notices and a scrolling announcement area.",UI,,https://re-ao.fyi/js/main.js

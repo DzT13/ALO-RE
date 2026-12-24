@@ -3,7 +3,7 @@
 Copy the block into a new coding session with access to [DzT13/ALO-RE](https://github.com/DzT13/ALO-RE).
 
 ```text
-Work in DzT13/ALO-RE. Read the current README, any applicable AGENTS.md and the four documents under docs/ in order. Inspect the current branch, git status and recent changes first. Preserve existing work. The initial review was documentation only. Check for later implementation before choosing what to add.
+Work in DzT13/ALO-RE. Read the current README, any applicable AGENTS.md and docs/01 through docs/04 in numerical order. Use docs/05-reao-guide.md, docs/06-feature-catalog.md and docs/07-rift-and-helper.md as optional research. The 73 feature groups are observations about another project. Keep this session scoped to M1. Inspect the current branch, git status and recent changes first. Preserve existing work. The initial review was documentation only. Check for later implementation before choosing what to add.
 
 Goal for this session
 Implement milestone M1, the original Lantern Yard two-browser prototype described in docs/03-browser-contract.md and docs/04-validation.md. Work locally. Do not deploy a public service or message anyone.
@@ -23,6 +23,10 @@ Engineering plan
 Completion
 Keep changes on a focused branch. If the current session authorizes submission, open a reviewable pull request and link it. Report files changed, commands run, actual pass/fail/skip counts and unresolved risks. Do not claim tests passed without running them. Do not begin M2 or change the protocol silently. If something blocks M1, finish independent work and document the smallest reproducible blocker.
 ```
+
+## Research update
+
+The [feature guide](docs/05-reao-guide.md) and [Rift and helper findings](docs/07-rift-and-helper.md) add evidence for room isolation, reconnect and inventory receipts. Preserve M1 scope. In T10, let the rooms share the same display name and verify that only the correct players see one another. Future experiments are listed separately in the research.
 
 ## Research questions for a later session
 

@@ -6,6 +6,16 @@
 
 Study REMAO's browser architecture and Preservation's game-state tests. Start with one independent server, one browser client and one original test map. Check whether two players can move, disconnect and return to the same authoritative world before committing to a larger project.
 
+## RE:AO feature research
+
+The [public site guide](docs/05-reao-guide.md) connects the project’s player-facing pages with its release history. The strongest link to Myth Angels Online is the Dimensional Rift. The 152 maps without expansion labels match the published Rift stage count, with live availability still unverified.
+
+| Start here | What you will find |
+| --- | --- |
+| [Feature catalog](docs/06-feature-catalog.md) · [CSV](docs/reao-features.csv) | 73 groups organized by player activity, with a source for each observation |
+| [Dimensional Rift and Angel Baby](docs/07-rift-and-helper.md) | MAO attribution, party play, rewards, eight helper tabs and lessons for independent tests |
+| [Map summary](docs/reao-map-summary.csv) | Aggregate counts for 29 named expansion labels and the blank group |
+
 ## Reading guide
 
 | Question | Document |
